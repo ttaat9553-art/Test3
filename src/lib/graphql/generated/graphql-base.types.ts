@@ -1993,6 +1993,8 @@ export type PartialSettingsType = Settings & {
     /** @deprecated Replaced with addExtensionStore and removeExtensionStore mutations, replace with extensionStores */
     extensionRepos?: Maybe<Array<Scalars['String']['output']>>;
     flareSolverrAsResponseFallback?: Maybe<Scalars['Boolean']['output']>;
+    flareSolverrAutoStartEnabled?: Maybe<Scalars['Boolean']['output']>;
+    flareSolverrExecutablePath?: Maybe<Scalars['String']['output']>;
     flareSolverrEnabled?: Maybe<Scalars['Boolean']['output']>;
     flareSolverrSessionName?: Maybe<Scalars['String']['output']>;
     flareSolverrSessionTtl?: Maybe<Scalars['Int']['output']>;
@@ -2096,6 +2098,8 @@ export type PartialSettingsTypeInput = {
     excludeNotStarted?: InputMaybe<Scalars['Boolean']['input']>;
     excludeUnreadChapters?: InputMaybe<Scalars['Boolean']['input']>;
     flareSolverrAsResponseFallback?: InputMaybe<Scalars['Boolean']['input']>;
+    flareSolverrAutoStartEnabled?: InputMaybe<Scalars['Boolean']['input']>;
+    flareSolverrExecutablePath?: InputMaybe<Scalars['String']['input']>;
     flareSolverrEnabled?: InputMaybe<Scalars['Boolean']['input']>;
     flareSolverrSessionName?: InputMaybe<Scalars['String']['input']>;
     flareSolverrSessionTtl?: InputMaybe<Scalars['Int']['input']>;
@@ -2740,6 +2744,8 @@ export type Settings = {
     /** @deprecated Replaced with addExtensionStore and removeExtensionStore mutations, replace with extensionStores */
     extensionRepos?: Maybe<Array<Scalars['String']['output']>>;
     flareSolverrAsResponseFallback?: Maybe<Scalars['Boolean']['output']>;
+    flareSolverrAutoStartEnabled?: Maybe<Scalars['Boolean']['output']>;
+    flareSolverrExecutablePath?: Maybe<Scalars['String']['output']>;
     flareSolverrEnabled?: Maybe<Scalars['Boolean']['output']>;
     flareSolverrSessionName?: Maybe<Scalars['String']['output']>;
     flareSolverrSessionTtl?: Maybe<Scalars['Int']['output']>;
