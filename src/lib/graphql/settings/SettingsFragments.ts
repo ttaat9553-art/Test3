@@ -91,6 +91,8 @@ export const SERVER_SETTINGS = gql`
         flareSolverrSessionName
         flareSolverrSessionTtl
         flareSolverrAsResponseFallback
+        flareSolverrAutoStartEnabled
+        flareSolverrExecutablePath
 
         # Database
         databaseType

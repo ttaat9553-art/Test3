@@ -514,6 +514,23 @@ export const ServerSettings = () => {
                         }}
                     />
                 </ListItem>
+                <ListItem>
+                    <ListItemText
+                        primary={t`Start FlareSolverr automatically`}
+                        secondary={t`Start the local FlareSolverr executable automatically when a Cloudflare challenge requires it`}
+                    />
+                    <Switch
+                        edge="end"
+                        checked={serverSettings.flareSolverrAutoStartEnabled}
+                        onChange={(e) => updateServerSetting('flareSolverrAutoStartEnabled', e.target.checked)}
+                    />
+                </ListItem>
+                <TextSetting
+                    settingName={t`FlareSolverr executable path`}
+                    dialogDescription={t`Full path to flaresolverr.exe`}
+                    value={serverSettings.flareSolverrExecutablePath}
+                    handleChange={(path) => updateServerSetting('flareSolverrExecutablePath', path)}
+                />
                 <TextSetting
                     settingName={t`FlareSolverr server url`}
                     dialogDescription={t`The address of the FlareSolverr server`}
