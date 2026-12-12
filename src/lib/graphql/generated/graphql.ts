@@ -3234,6 +3234,8 @@ export type ResetServerSettingsMutation = {
             flareSolverrSessionName: string;
             flareSolverrSessionTtl: number;
             flareSolverrAsResponseFallback: boolean;
+        flareSolverrAutoStartEnabled: boolean;
+        flareSolverrExecutablePath: string;
             databaseType: Types.DatabaseType;
             databaseUrl: string;
             databaseUsername: string;
@@ -3317,6 +3319,8 @@ export type UpdateServerSettingsMutation = {
             flareSolverrSessionName: string;
             flareSolverrSessionTtl: number;
             flareSolverrAsResponseFallback: boolean;
+        flareSolverrAutoStartEnabled: boolean;
+        flareSolverrExecutablePath: string;
             databaseType: Types.DatabaseType;
             databaseUrl: string;
             databaseUsername: string;
@@ -3396,6 +3400,8 @@ export type GetServerSettingsQuery = {
         flareSolverrSessionName: string;
         flareSolverrSessionTtl: number;
         flareSolverrAsResponseFallback: boolean;
+        flareSolverrAutoStartEnabled: boolean;
+        flareSolverrExecutablePath: string;
         databaseType: Types.DatabaseType;
         databaseUrl: string;
         databaseUsername: string;
